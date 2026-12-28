@@ -131,7 +131,7 @@ async def handle(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
                 if second:
                     lines.append(
-                        f"{number}. {first} — {second}"
+                        f"{number}. {first} - {second}"
                     )
                 else:
                     lines.append(
